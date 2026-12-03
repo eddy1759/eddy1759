@@ -24,7 +24,7 @@ Most recently I was a **Product Engineer at [LuftSocial](https://luftsocial.com)
 - shipped an **MCP server** that lets ChatGPT and Claude work with the product through OAuth-scoped tools
 - designed a **public Developer API** (API keys, idempotent publishing, request logging, k6 load tests) and a dedicated **OIDC auth service** with passkeys and MFA
 
-I also lead builds on contract. Two of them are live in production: **HeraldsNation Live**, a multi-centre live-audio broadcasting platform (NestJS, Next.js, HLS, BullMQ), and **Frame**, a photo-frame app backend with an image-rendering pipeline.
+I also lead builds on contract. Two of them are live in production: **[HeraldsNation Live](https://live.heraldsnation.org)**, a multi-centre live-audio broadcasting platform (NestJS, Next.js, HLS, BullMQ), and **Frame**, a photo-frame app backend with an image-rendering pipeline.
 
 ---
 
