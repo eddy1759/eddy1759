@@ -1,129 +1,103 @@
-# 👋 Hi, I’m Edet Emmanuel Asuquo
+# 👋 Hi, I'm Edet Emmanuel Asuquo
 
-**Backend-Heavy Full Stack Product Engineer**  
-I build **reliable, cloud-native systems** and **AI-powered developer tools** that scale in production — not just demos.
+**Product Engineer · Backend & Applied AI**
+I build the parts of a product people don't see but always feel: **scalable backends, reliable integrations, auth and billing systems**, and lately, **AI that does real work inside real products**.
 
-I specialize in turning complex engineering problems into **simple, resilient, automation-first products**, with a strong bias for:
-- system reliability
-- developer productivity
-- long-term maintainability
+My standard is simple: *technically sound and commercially viable.*
 
-🚀 Open to **senior backend**, **founding engineer**, and **infrastructure-focused product roles**.
+🟢 **Open to work:** senior backend, product engineering and applied AI roles (remote, full-time or contract).
 
 <img src="https://komarev.com/ghpvc/?username=eddy1759&style=flat-square&color=blue" alt="profile views"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/edet-e-asuquo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/edetasuquo)
+[![Blog](https://img.shields.io/badge/Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://eddy.hashnode.dev/)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/eddyozone)
-[![Blog](https://img.shields.io/badge/Engineering%20Blog-F97316?style=for-the-badge&logo=hashnode&logoColor=white)](https://eddy.hashnode.dev/)
-[![Shipguard Blog](https://img.shields.io/badge/Shipguard%20Blog-22C55E?style=for-the-badge&logo=hashnode&logoColor=white)](https://blog.shipguard.dev)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edetasuquo23@gmail.com)
 
 ---
 
-## 🚀 Featured Work
+## 🛠️ What I've been building
 
-### 🛡️ Ship Guard — Engineering Intelligence for Safer Releases
+Most recently I was a **Product Engineer at [LuftSocial](https://luftsocial.com)**, a multi-tenant social media management platform. There I:
 
-<a href="https://shipguard.dev" target="_blank">
-  <img src="https://shipguard.dev/og-image.png" alt="Ship Guard" />
-</a>
+- built a **cross-platform analytics engine** that pulls metrics from Meta, LinkedIn, YouTube, X, TikTok and Threads
+- shipped an **MCP server** that lets ChatGPT and Claude work with the product through OAuth-scoped tools
+- designed a **public Developer API** (API keys, idempotent publishing, request logging, k6 load tests) and a dedicated **OIDC auth service** with passkeys and MFA
 
-**Ship Guard** is a B2B SaaS platform that converts **institutional engineering knowledge into automated safeguards**.
-
-Instead of postmortems living in docs, Ship Guard:
-- learns from **past incidents**
-- detects risky patterns
-- delivers **context-aware feedback directly on pull requests**
-
-**Outcome:** fewer regressions, faster reviews, safer deployments.
-
-**Highlights**
-- AI-powered *Incident Memory*
-- PR-level risk detection
-- Built for real-world engineering teams
-
-🔗 **Product:** https://shipguard.dev  
-🔗 **Docs:** https://docs.shipguard.dev  
-🔗 **Engineering Blog:** https://blog.shipguard.dev
+I also lead builds on contract. Two of them are live in production: **HeraldsNation Live**, a multi-centre live-audio broadcasting platform (NestJS, Next.js, HLS, BullMQ), and **Frame**, a photo-frame app backend with an image-rendering pipeline.
 
 ---
 
-### 🎁 GitHub Wrapped — Developer Analytics with Personality
+## 🚀 Featured Projects
 
-<a href="https://githubdevwrap.vercel.app" target="_blank">
-  <img src="https://githubdevwrap.vercel.app/og-image.png" alt="GitHub Wrapped" />
-</a>
+### 🎁 DevWrapped: your year in code
 
-A year-in-review experience for developers:
-- analyze GitHub activity
-- visualize coding patterns
-- get *AI-powered insights (and roasts)*
+[![DevWrapped 2026](https://githubdevwrap.vercel.app/api/card?username=eddy1759&year=2026&theme=cobalt)](https://githubdevwrap.vercel.app/?u=eddy1759&year=2026)
 
-🔗 **Live:** https://githubdevwrap.vercel.app  
-🔗 **Repo:** https://github.com/eddy1759/devwrapped
+An editorial year-in-review for developers. It turns your GitHub activity into a **10-chapter interactive story**, a **bento dashboard** and a **downloadable poster**.
+
+- **Zero sign-up:** unwrap any public profile from a link, or connect GitHub OAuth to include private contributions
+- **Deep telemetry:** contribution heatmap, streaks, monthly and weekday velocity, byte-accurate languages, coding chronotype, and a commit-craft score
+- **Compare:** head-to-head `/vs/userA/userB` scoreboards and year-over-year growth
+- **AI verdicts:** Gemini-powered "Witty Roast" and "Executive Hype" modes, with deterministic fallbacks
+- **Share it:** poster studio (3× PNG, 4:5 and 9:16) and a live **README card**, like the one above
+- 2026, 2025 and 2024 archives · Next.js 16, React 19, Tailwind v4, Neon Postgres cache that fails open
+
+🔗 **[See your wrap](https://githubdevwrap.vercel.app)** · **[Repo](https://github.com/eddy1759/devwrapped)**
 
 ---
 
-### 🎁 System Design Lab — Interactive system design learning — build, simulate, and validate distributed architectures.
+### 🧩 System Design Lab: build it, break it, understand it
 
 <a href="https://system-design-lab-alpha.vercel.app/" target="_blank">
-  <img src="https://i.imgur.com/iDRn0zv.jpeg" alt="System Design Lab" />
+<img src="https://i.imgur.com/iDRn0zv.jpeg" alt="System Design Lab" />
 </a>
 
-Design systems like an engineer, not just a theorist:
+- **Build visually:** drag, connect and compose distributed systems
+- **Simulate behaviour:** see latency, throughput, scaling and failures in real time
+- **Design challenges:** validate your architecture against real scenarios
+- **Export to real infra:** generate Docker Compose and Terraform from your design
+- **AI insights:** trade-offs and bottlenecks, explained
 
-- 🧩 **Build visually** — drag, connect, and compose distributed systems in real time  
-- ⚙️ **Simulate behavior** — see latency, throughput, scaling, and failure impact instantly  
-- 🚀 **Export to real infra** — generate Docker Compose and Terraform configs from your design  
-- 🧠 **Get AI insights** — analyze architecture decisions, trade-offs, and bottlenecks  
-- 🔥 **Stress-test your system** — uncover weak points before they break in production  
-
-Turn ideas into deployable systems — not just diagrams.
-
-🔗 **Live:** https://system-design-lab-alpha.vercel.app/  
-🔗 **Repo:** https://github.com/eddy1759/system-design-lab
+🔗 **[Live](https://system-design-lab-alpha.vercel.app/)** · **[Repo](https://github.com/eddy1759/system-design-lab)**
 
 ---
 
-## 🧠 Engineering Focus
+### 🤖 Applied AI
 
-I operate at the intersection of **backend systems, infrastructure, and product engineering**.
-
-**Core Stack**
-- **Backend:** Node.js, TypeScript, NestJS, Express
-- **Frontend:** Next.js, Tailwind CSS
-- **Data:** PostgreSQL, Redis
-- **Infra & DevOps:** Docker, AWS, CI/CD pipelines
-- **Automation:** n8n, event-driven workflows
-- **Architecture:** modular monoliths, service-oriented systems, async pipelines
-
-**What I care about**
-- designing systems that **fail gracefully**
-- reducing operational load through **automation**
-- building platforms that engineers *actually enjoy using*
+| Project | What it does | Stack |
+|---|---|---|
+| **[Nutrify](https://github.com/eddy1759/Nutrify)** | Food-label analysis: OCR, a quantised DistilBERT NOVA classifier served on ONNX Runtime (~2 s p95 on CPU), allergen detection, LLM insights | NestJS, FastAPI, ONNX, Expo |
+| **[Clinic Flow Agent](https://github.com/eddy1759/clinic-flow-agent)** | Text and voice appointment assistant with schema-validated tool calling, Google Calendar booking and safe fallbacks | NestJS, OpenAI, Zod, PostgreSQL |
+| **[NFL RAG Explorer](https://github.com/eddy1759/nfl_rag_explorer)** | LangGraph agent that routes questions to SQL or vector search, evaluated with DeepEval | Python, LangGraph, Qdrant |
+| **[AgentRail](https://github.com/eddy1759/agentrail)** | Reliable AI workflows for support triage and sales-lead qualification, provider-agnostic, with evals | NestJS, Prisma |
+| **[Resume Ranker](https://github.com/eddy1759/resume-ranker)** | Candidate ranking that combines XGBoost scoring with LLM analysis | Python, FastAPI, spaCy |
 
 ---
 
-## 🧩 Experience & Impact
+## 🧠 Stack
 
-- Built and shipped **production-grade systems** across fintech, safety-tech, agrotech, devtools, edutech, and web3
-- Designed APIs and pipelines optimized for **scale, performance, and maintainability**
-- Strong believer in **engineering leverage** — small teams, big impact
-- Comfortable owning projects **end-to-end**: idea → architecture → infra → production
+- **Backend:** Node.js, TypeScript, NestJS, Express, Python, FastAPI
+- **Data:** PostgreSQL, Redis, Prisma, TypeORM, pgvector, Qdrant
+- **Async & infra:** BullMQ, RabbitMQ, Docker, AWS (ECS, S3, SQS), OpenTofu/Terraform, GitHub Actions
+- **Auth & security:** OAuth 2.0 / OIDC, passkeys, MFA, row-level security
+- **Applied AI:** OpenAI, Gemini, Bedrock, LangChain, LangGraph, MCP, RAG, evals (DeepEval, golden sets)
+- **Observability:** Prometheus, Grafana, Sentry, k6
+- **Frontend:** React, Next.js, Tailwind
 
----
-
-## 🤝 Collaboration & Contact
-
-- Open to **open-source collaboration**
-- Interested in **early-stage startups** and **high-ownership engineering teams**
-- Reach me at: **edetasuquo23@gmail.com**
+**What I care about:** systems that fail gracefully, retries and idempotency that make AI dependable, and products engineers actually enjoy using.
 
 ---
 
-🔥 *I build systems that protect teams from failure, automate the boring stuff, and scale with confidence.*
+## 📊 Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=eddy1759&show_icons=true&include_all_commits=true&hide_border=true" alt="Edet's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eddy1759&langs_count=8&layout=compact&hide_border=true" alt="Top languages" />
+</p>
 
 ---
 
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=eddy1759&show_icons=true&include_all_commits=true&show=prs_merged,prs_merged_percentage" alt="Edet's GitHub stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eddy1759&langs_count=12&layout=compact&theme=dark&background=000000&hide_border=true" alt="Edet's GitHub stats" /> |
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=eddy1759&" alt="eddy1759" /></p>
-| ------------- | ------------- |
+## 🤝 Let's talk
+
+Hiring, building something, or want to collaborate on open source? Reach me at **edetasuquo23@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/edetasuquo).
